@@ -1,0 +1,23 @@
+1. Extract the ZIP and open the SOA-FoodDelivery-Project folder in VS Code.
+2. Make sure JDK 17+ and Maven are installed.
+
+Terminal 1:
+cd restaurant-service
+mvn spring-boot:run
+
+Terminal 2:
+cd order-service
+mvn spring-boot:run
+
+Test Restaurant Service:
+GET http://localhost:8081/restaurants
+
+Test Order Service with Postman/Thunder Client:
+POST http://localhost:8082/orders
+Content-Type: application/json
+
+{
+  "userId": 101,
+  "restaurantId": 1,
+  "items": ["Veg Biryani", "Paneer Tikka"]
+}
